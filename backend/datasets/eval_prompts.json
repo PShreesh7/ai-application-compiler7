@@ -1,0 +1,26 @@
+{
+  "normal": [
+    "Build a CRM for real estate agents with contacts, property listings, and premium analytics.",
+    "Create a task management app with projects, subtasks, user assignments, and due dates.",
+    "Build an e-commerce platform with products, shopping cart, checkout flow, and user reviews.",
+    "Design a social network for pets with profiles, photo feeds, likes, and comments.",
+    "Create a fitness tracking app with workout logs, diet plans, and progress charts.",
+    "Build a recipe sharing platform where users can post recipes, rate them, and save favorites.",
+    "Design a customer support ticketing system with queues, agents, priority levels, and SLA tracking.",
+    "Create a freelance marketplace with job postings, bids, portfolios, and secure payments.",
+    "Build a real-time chat application with direct messages, group channels, and file sharing.",
+    "Design a learning management system with courses, lessons, quizzes, and student progress."
+  ],
+  "edge_cases": [
+    "Build an app.",
+    "Create a secure banking app with no authentication.",
+    "Make something that does everything.",
+    "Build an app with a users table but no ID field.",
+    "Create a dashboard that shows all data but nobody is allowed to see it.",
+    "I want a website with a login page, but don't save any user data anywhere.",
+    "Design an app where admins can delete users, but there are no users.",
+    "Build a ride-sharing app.",
+    "Create an app with a frontend that connects to an API that doesn't exist.",
+    "Make a social media app where the only feature is logout."
+  ]
+}
